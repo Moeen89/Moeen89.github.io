@@ -1,0 +1,10 @@
+# Keep raw personal photos local and out of the public repository
+photos/
+photo/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
