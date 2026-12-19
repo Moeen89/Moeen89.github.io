@@ -116,30 +116,6 @@
   }
 
   /* ------------------------------------------------------------------------
-     1b. Immersive Portrait Color Aura (drawn ONCE at 14x14 -> GPU-upscaled)
-         Bleeds the photo's real colors softly into the surrounding glass card
-         with zero CSS filter: blur() cost and automatic adaptation on swap.
-     ------------------------------------------------------------------------ */
-  var portraitImg = document.getElementById("portrait-img");
-  var portraitAura = document.getElementById("portrait-aura");
-  function paintPortraitAura() {
-    if (!portraitImg || !portraitAura || !portraitImg.naturalWidth) return;
-    var auraCtx = portraitAura.getContext("2d");
-    if (!auraCtx) return;
-    auraCtx.imageSmoothingEnabled = true;
-    auraCtx.imageSmoothingQuality = "high";
-    auraCtx.clearRect(0, 0, portraitAura.width, portraitAura.height);
-    auraCtx.drawImage(portraitImg, 0, 0, portraitAura.width, portraitAura.height);
-  }
-  if (portraitImg) {
-    if (portraitImg.complete) {
-      paintPortraitAura();
-    } else {
-      portraitImg.addEventListener("load", paintPortraitAura);
-    }
-  }
-
-  /* ------------------------------------------------------------------------
      2. Theme Toggle
      ------------------------------------------------------------------------ */
   var themeToggle = document.getElementById("theme-toggle");
