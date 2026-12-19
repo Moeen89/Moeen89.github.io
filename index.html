@@ -26,17 +26,13 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="ambient-canvas" aria-hidden="true">
-    <div class="ambient-grid"></div>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-  </div>
+  <canvas id="liquid-bg" aria-hidden="true"></canvas>
 
   <header class="nav-wrap">
     <nav class="nav-pill" aria-label="Primary">
       <a class="nav-brand" href="#about">Moein Samadi</a>
-      <div class="nav-links">
+      <div class="nav-links" id="nav-links">
+        <div class="nav-droplet" id="nav-droplet" aria-hidden="true"></div>
         <a class="nav-link active" href="#about">About</a>
         <a class="nav-link" href="#research">Research</a>
         <a class="nav-link" href="#projects">Projects</a>
@@ -59,7 +55,7 @@
 
   <main class="container">
     <!-- About / Hero -->
-    <section id="about" class="glass hero-card glass-interactive">
+    <section id="about" class="liquid-card hero-card">
       <div class="hero-grid">
         <div>
           <div class="hero-eyebrow">Computer Science &amp; Machine Learning</div>
@@ -141,7 +137,7 @@
       </div>
 
       <div class="stack">
-        <article class="glass glass-interactive research-card reveal">
+        <article class="liquid-card liquid-lift research-card">
           <div class="card-top">
             <h3 class="card-title">Reasoning Budgets for Queue-Aware LLM Serving</h3>
             <span class="date-pill accent">Oct 2026 – Present</span>
@@ -161,7 +157,7 @@
           </div>
         </article>
 
-        <article class="glass glass-interactive research-card reveal">
+        <article class="liquid-card liquid-lift research-card">
           <div class="card-top">
             <h3 class="card-title">Automatic Detection of Brachial Plexus Injury</h3>
             <span class="date-pill">Jan 2025 – Jul 2026</span>
@@ -180,7 +176,7 @@
           </div>
         </article>
 
-        <article class="glass glass-interactive research-card reveal">
+        <article class="liquid-card liquid-lift research-card">
           <div class="card-top">
             <h3 class="card-title">Label Disagreement via Imprecise Learning</h3>
             <span class="date-pill">Jul 2025 – Aug 2025</span>
@@ -198,7 +194,7 @@
           </div>
         </article>
 
-        <article class="glass glass-interactive research-card reveal">
+        <article class="liquid-card liquid-lift research-card">
           <div class="card-top">
             <h3 class="card-title">Memory Systems in Multi-GPU Architectures</h3>
             <span class="date-pill">Jul 2023 – Sep 2023</span>
@@ -224,7 +220,7 @@
       </div>
 
       <div class="grid-2">
-        <article class="glass glass-interactive project-card reveal">
+        <article class="liquid-card liquid-lift project-card">
           <div>
             <div class="card-top">
               <h3 class="card-title">Security Analysis of FedLoVA</h3>
@@ -243,7 +239,7 @@
           </div>
         </article>
 
-        <article class="glass glass-interactive project-card reveal">
+        <article class="liquid-card liquid-lift project-card">
           <div>
             <div class="card-top">
               <h3 class="card-title">Stress-Testing FLForensics</h3>
@@ -262,7 +258,7 @@
           </div>
         </article>
 
-        <article class="glass glass-interactive project-card reveal">
+        <article class="liquid-card liquid-lift project-card">
           <div>
             <div class="card-top">
               <h3 class="card-title">IMDB Information Retrieval System</h3>
@@ -286,7 +282,7 @@
           </div>
         </article>
 
-        <article class="glass glass-interactive project-card reveal">
+        <article class="liquid-card liquid-lift project-card">
           <div>
             <div class="card-top">
               <h3 class="card-title">Deep Learning Portfolio</h3>
@@ -320,7 +316,7 @@
       </div>
 
       <div class="grid-2">
-        <div class="glass panel-card reveal">
+        <div class="liquid-card panel-card">
           <h3 class="panel-heading">Education</h3>
 
           <div class="entry">
@@ -348,7 +344,7 @@
           </div>
         </div>
 
-        <div class="glass panel-card reveal">
+        <div class="liquid-card panel-card">
           <h3 class="panel-heading">Industry &amp; Teaching</h3>
 
           <div class="entry">
@@ -388,7 +384,7 @@
       </div>
 
       <div class="grid-2">
-        <div class="glass panel-card reveal">
+        <div class="liquid-card panel-card">
           <h3 class="panel-heading">Honors &amp; Leadership</h3>
           <ul class="honor-list">
             <li class="honor-item">
@@ -409,7 +405,7 @@
           </ul>
         </div>
 
-        <div class="glass panel-card reveal">
+        <div class="liquid-card panel-card">
           <h3 class="panel-heading">Technical Stack</h3>
 
           <div class="skill-group">
@@ -454,7 +450,7 @@
       </div>
     </section>
 
-    <footer class="glass footer">
+    <footer class="liquid-card footer">
       <span>© <span id="year">2026</span> Moein Samadi</span>
       <div class="footer-links">
         <a href="mailto:Moein.samadia@gmail.com">Moein.samadia@gmail.com</a>
